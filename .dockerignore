@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+.env
+
+# Flask
+instance/
+.webassets-cache
+
+# IDEs
+.vscode/
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Documentation
+README.md
+
